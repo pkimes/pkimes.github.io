@@ -1,25 +1,15 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
-  
   <url>
     <loc>http://pkimes.github.io/cv/</loc>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>http://pkimes.github.io/teaching/</loc>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>http://pkimes.github.io/categories/</loc>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>http://pkimes.github.io/</loc>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>http://pkimes.github.io/tags/</loc>
   </url>
-  
 </urlset>
